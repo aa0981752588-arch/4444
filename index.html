@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>嘉義大學校園介紹</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Microsoft JhengHei",sans-serif;background:#f5f7fa;color:#333}
+header{position:fixed;top:0;width:100%;background:#0b4f6c;color:#fff;padding:12px 20px;z-index:99}
+nav a{color:#fff;text-decoration:none;margin:0 10px}
+.hero{height:100vh;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url("圖檔.png") center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff}
+.hero h1{font-size:3em;margin:.2em}
+.hero p{font-size:1.2em;max-width:800px}
+.btn{display:inline-block;margin-top:20px;background:#2ea44f;color:#fff;padding:12px 24px;border-radius:30px;text-decoration:none}
+section{padding:90px 10%}
+h2{color:#0b4f6c;border-left:6px solid #0b4f6c;padding-left:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 4px 10px rgba(0,0,0,.12);transition:.3s}
+.card:hover{transform:translateY(-6px)}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #ccc;padding:10px;text-align:center}
+th{background:#0b4f6c;color:#fff}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
+.gallery img{width:100%;border-radius:10px}
+.timeline{border-left:4px solid #0b4f6c;margin-left:20px}
+.event{margin:20px 0;padding-left:20px;opacity:0;transform:translateX(-30px);transition:1s}
+.event.show,.fade.show{opacity:1;transform:none}
+.fade{opacity:0;transform:translateY(30px);transition:1s}
+footer{background:#0b4f6c;color:#fff;text-align:center;padding:25px}
+#topBtn{position:fixed;right:20px;bottom:20px;padding:12px;border:none;border-radius:50%;background:#0b4f6c;color:#fff;display:none;cursor:pointer}
+</style>
+</head>
+<body>
+<header><nav>
+<a href="#home">首頁</a>
+<a href="#about">嘉義大學</a>
+<a href="#lantan">蘭潭</a>
+<a href="#xinmin">新民</a>
+<a href="#compare">比較</a>
+<a href="#life">生活</a>
+<a href="#gallery">藝廊</a>
+</nav></header>
+
+<section class="hero" id="home">
+<div>
+<h1>嘉義大學校園介紹</h1>
+<p>探索嘉義大學兩大特色校區，走進蘭潭的自然風光與新民的人文歷史。</p>
+<a class="btn" href="#about">開始探索</a>
+</div>
+</section>
+
+<section id="about" class="fade">
+<h2>嘉義大學簡介</h2>
+<img src="logo-轉檔前格式-為-png.webp" style="max-width:280px;width:100%;float:right;margin:10px;border-radius:10px">
+<p>嘉義大學目前共有蘭潭、民雄、新民、林森四個校區。農學院、理工學院與生命科學院位於蘭潭校區；管理學院與獸醫學院位於新民校區。</p>
+<ul>
+<li>校史與創校沿革</li>
+<li>校訓</li>
+<li>蘭潭、新民校區分布</li>
+</ul>
+<div style="clear:both"></div>
+</section>
+
+<section id="lantan" class="fade">
+<h2>蘭潭校區</h2>
+<div class="cards">
+<div class="card"><h3>校區特色</h3><p>校本部、鄰近蘭潭水庫，自然生態豐富。</p></div>
+<div class="card"><h3>景點</h3><p>中正樓、圖資館、瑞穗館、昆蟲館、湖畔步道。</p></div>
+<div class="card"><h3>學院</h3><p>農學院、理工學院、生命科學院。</p></div>
+</div>
+</section>
+
+<section id="xinmin" class="fade">
+<h2>新民校區</h2>
+<div class="cards">
+<div class="card"><h3>校區介紹</h3><p>原嘉義農林舊址，2006年啟用。</p></div>
+<div class="card"><h3>景點</h3><p>管理學院、圖書館、國際會議廳、獸醫館。</p></div>
+<div class="card"><h3>學院</h3><p>管理學院、獸醫學院。</p></div>
+</div>
+
+<h3>歷史時間軸</h3>
+<div class="timeline">
+<div class="event"><strong>1919</strong> 嘉義農林學校創立</div>
+<div class="event"><strong>1938</strong> 遷至新民校區</div>
+<div class="event"><strong>1985</strong> 遷往蘭潭校區</div>
+<div class="event"><strong>2000</strong> 嘉義大學成立</div>
+<div class="event"><strong>2006</strong> 新民校區正式啟用</div>
+</div>
+</section>
+
+<section id="compare" class="fade">
+<h2>校區比較</h2>
+<table>
+<tr><th>項目</th><th>蘭潭</th><th>新民</th></tr>
+<tr><td>位置</td><td>東區</td><td>西區</td></tr>
+<tr><td>面積</td><td>約115公頃</td><td>約11公頃</td></tr>
+<tr><td>學院</td><td>農學、理工、生命</td><td>管理、獸醫</td></tr>
+<tr><td>環境</td><td>自然生態</td><td>市區便利</td></tr>
+</table>
+</section>
+
+<section id="life" class="fade">
+<h2>校園生活</h2>
+<div class="cards">
+<div class="card">🍜 美食推薦</div>
+<div class="card">🏠 宿舍介紹</div>
+<div class="card">🚌 交通資訊</div>
+<div class="card">🚲 YouBike站點</div>
+</div>
+</section>
+
+<section id="gourmet food" class="fade">
+<h2>美食推薦</h2>
+<div class="gourmet food">
+   <img src="images (1)-轉檔前格式-為-jpg.webp" alt="蘭潭美食">
+   <p>蘭潭校區周邊美食:校園內有多家餐廳與小吃店，提供學生多樣化的餐飲選擇。</p>
+   <img src="1280-轉檔前格式-為-jpeg.webp" alt="新民美食">
+   <p>新民校區周邊美食:校園附近有許多知名小吃與餐廳，方便學生用餐。</p>
+</div>
+</section>
+
+<section id="dorm" class="fade">
+<h2>宿舍介紹</h2>
+<div class="dorm">
+   <img src="蘭潭宿舍-轉檔前格式-為-jpg.webp" alt="蘭潭宿舍">
+   <p>蘭潭宿舍:蘭潭校區為嘉義大學校本部，設有農學院、理工學院及生命科學院。宿舍區共有：
+
+一舍（研究生宿舍）
+二舍
+女三舍
+五舍
+六舍
+
+宿舍區設施完善，包括：
+
+門禁管理系統
+宿舍餐廳（自助餐、麵食、早餐等）
+機車停車場
+監視系統
+涼亭與休憩空間
+飲水機及網路設備
+
+整體環境鄰近蘭潭風景區，校園景觀優美，是嘉大住宿環境最完整的校區之一。</p>
+   <img src="圖4-轉檔前格式-為-png.webp" alt="新民宿舍">
+   <p>新民宿舍:新民校區為管理學院及獸醫學院所在地。
+
+明德樓宿舍
+
+特色：
+
+位於校區內
+交通便利
+鄰近市區商圈
+生活機能佳
+環境安靜
+
+目前可容納約 340 名學生住宿。
+
+新建學生宿舍
+
+學校近年興建全新宿舍大樓：
+
+地上9層、地下1層
+180間雙人套房
+18間單人套房
+共378床
+低樓層規劃商店空間
+
+新宿舍將進一步改善新民校區住宿需求。</p>
+</div>
+</section>
+
+<section id="transportation" class="fade">
+<h2>交通資訊</h2>
+<div class="transportation">
+   <img src="full-轉檔前格式-為-jpeg.webp" alt="蘭潭交通">
+   <p>蘭潭校區交通方式：
+從國道1號嘉義交流道下，經北港路、世賢路、高鐵大道、垂楊路及彌陀路即可抵達。
+從國道3號中埔交流道下，經大義路、忠義橋及八掌溪堤防道路可到達校區。
+搭乘臺鐵至嘉義車站後，可轉乘嘉義市公車前往蘭潭校區。</p>
+   <img src="7207.webp" alt="新民交通">
+   <img src="7208.webp" alt="新民交通">
+   <img src="7213.webp" alt="新民交通">
+   <p>新民校區公車資訊</p>
+</div>
+</section>
+
+<section id="UBIKE" class="fade">
+<h2>UBIKE站點</h2>
+<div class="UBIKE">
+<img src="螢幕擷取畫面 2026-06-24 155837-轉檔前格式-為-png.webp" alt="蘭潭校區UBIKE站點">
+<p>嘉義大學（蘭潭校區）：（嘉大咖啡園旁）。嘉義大學學生活動中心（美食街旁）。嘉義大學蘭潭招待所（近教職員宿舍
+    及招待所）。嘉義大學嘉禾館（校內體育館旁）。嘉義大學行政中心（電物一館旁）。蘭潭音樂噴泉（嘉大宿舍側門）</p>
+<img src="新民UBIKE-轉檔前格式-為-png.webp" alt="新民校區UBIKE站點">
+<p>嘉義大學（新民路）位置：校區大門口旁、新民路公車站附近</p>
+</div>
+</section>
+
+<section id="gallery" class="fade">
+<h2>照片藝廊</h2>
+<div class="gallery">
+<img src="Canon EOS 6D_20171213_101528-轉檔前格式-為-jpg.webp" alt="蘭潭校區">
+<p>蘭潭校區</p>
+<img src="1130722更正建物名稱-a3檔案-轉檔前格式-為-jpg.webp" alt="蘭潭校區平面圖">
+<p>蘭潭校區平面圖</p>
+<img src="images-轉檔前格式-為-jpg.webp" alt="新民校區">
+<p>新民校區</p>
+<img src="新民校區平面圖-轉檔前格式-為-jpg.webp" alt="新民校區平面圖">
+<p>新民校區平面圖</p>
+</div>
+</section>
+
+</div>
+<h3>學生心得</h3>
+<blockquote>「蘭潭校區最吸引人的地方是自然環境。」</blockquote>
+<blockquote>「新民校區交通方便，生活機能很好。」</blockquote>
+</section>
+
+<footer>© 嘉義大學校園介紹網站（課程示範）</footer>
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.15});
+document.querySelectorAll('.fade,.event').forEach(x=>io.observe(x));
+window.addEventListener('scroll',()=>{topBtn.style.display=scrollY>300?'block':'none';});
+</script>
+</body>
+</html>
